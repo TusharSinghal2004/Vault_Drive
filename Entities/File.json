@@ -1,0 +1,52 @@
+{
+  "name": "File",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "File name with extension"
+    },
+    "file_uri": {
+      "type": "string",
+      "description": "Private storage URI for the file"
+    },
+    "file_type": {
+      "type": "string",
+      "description": "MIME type of the file"
+    },
+    "file_size": {
+      "type": "number",
+      "description": "File size in bytes"
+    },
+    "folder_id": {
+      "type": "string",
+      "description": "ID of parent folder, null for root"
+    },
+    "is_favorite": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether file is marked as favorite"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Tags for organizing files"
+    },
+    "description": {
+      "type": "string",
+      "description": "Optional file description"
+    },
+    "thumbnail_url": {
+      "type": "string",
+      "description": "Public thumbnail URL for images"
+    }
+  },
+  "required": [
+    "name",
+    "file_uri",
+    "file_type",
+    "file_size"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Folder",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Folder name"
+    },
+    "parent_folder_id": {
+      "type": "string",
+      "description": "ID of parent folder, null for root"
+    },
+    "color": {
+      "type": "string",
+      "enum": [
+        "blue",
+        "red",
+        "green",
+        "yellow",
+        "purple",
+        "orange",
+        "gray"
+      ],
+      "default": "blue",
+      "description": "Folder color theme"
+    },
+    "is_favorite": {
+      "type": "boolean",
+      "default": false,
+      "description": "Whether folder is marked as favorite"
+    }
+  },
+  "required": [
+    "name"
+  ]
+}

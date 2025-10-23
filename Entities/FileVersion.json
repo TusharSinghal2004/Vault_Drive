@@ -1,0 +1,36 @@
+{
+  "name": "FileVersion",
+  "type": "object",
+  "properties": {
+    "file_id": {
+      "type": "string",
+      "description": "ID of the file"
+    },
+    "version_number": {
+      "type": "number",
+      "description": "Version number"
+    },
+    "file_uri": {
+      "type": "string",
+      "description": "Private storage URI for this version"
+    },
+    "file_size": {
+      "type": "number",
+      "description": "File size in bytes"
+    },
+    "uploaded_by": {
+      "type": "string",
+      "description": "Email of user who uploaded this version"
+    },
+    "change_note": {
+      "type": "string",
+      "description": "Note about what changed in this version"
+    }
+  },
+  "required": [
+    "file_id",
+    "version_number",
+    "file_uri",
+    "file_size"
+  ]
+}

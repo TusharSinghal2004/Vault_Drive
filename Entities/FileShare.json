@@ -1,0 +1,36 @@
+{
+  "name": "FileShare",
+  "type": "object",
+  "properties": {
+    "file_id": {
+      "type": "string",
+      "description": "ID of the shared file"
+    },
+    "shared_with_email": {
+      "type": "string",
+      "description": "Email of user the file is shared with"
+    },
+    "permission": {
+      "type": "string",
+      "enum": [
+        "view",
+        "edit"
+      ],
+      "default": "view",
+      "description": "Permission level for shared user"
+    },
+    "shared_by": {
+      "type": "string",
+      "description": "Email of user who shared the file"
+    },
+    "message": {
+      "type": "string",
+      "description": "Optional message included with share"
+    }
+  },
+  "required": [
+    "file_id",
+    "shared_with_email",
+    "shared_by"
+  ]
+}
